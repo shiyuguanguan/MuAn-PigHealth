@@ -1,0 +1,71 @@
+# Java / Maven
+backend/target/
+*.log
+*.class
+
+# Node / Vite
+frontend/admin/node_modules/
+frontend/admin/dist/
+
+frontend/web/node_modules/
+frontend/web/dist/
+
+miniapp/node_modules/
+miniapp/dist/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时备份
+*_backup_*
+
+# Codex / local build artifacts
+.codex_analysis/
+.build-editable/
+competition_submission/
+
+# Python / experiment generated files
+**/__pycache__/
+*.pyc
+experiment/runner/.classes/
+experiment/runner/.lib/
+experiment/logs/
+experiment/results/
+experiment/figures/generated/
+experiment/config/experiment-config.yml
+
+# Local environment files (keep *.example files)
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+.codex/
+.agents/
+node_modules/
+target/
+dist/
+unpackage/
+.cache/
+.pytest_cache/
+*.pem
+*.p12
+*.key
+*.7z
+*.zip
+*.ppt
+*.pptx
+*申报书*
+*查新报告*
+*内部佐证*
+*答辩*
+doc/PROJECT_HANDOFF_*
+doc/img/
+backend/backend/
+experiment/evidence/**/05_logs/

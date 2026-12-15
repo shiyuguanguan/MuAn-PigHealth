@@ -1,0 +1,6 @@
+﻿risk_level,pass_percent,correct,total
+GREEN,100.0,3,3
+YELLOW,100.0,1,1
+ORANGE,100.0,3,3
+RED,100.0,2,2
+INSUFFICIENT,100.0,1,1

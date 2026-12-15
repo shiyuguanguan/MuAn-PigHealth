@@ -1,0 +1,33 @@
+{
+  "run_id": "20261003_114717",
+  "started_backend_port": 20001,
+  "experiment_mode": "final",
+  "cases_file": "experiment/cases/cases_final.csv",
+  "cases_sha256": "2dc711b1c43a6527b443d37b590f1a1afea234075f2e97323ce535e833306c4e",
+  "experiment_user_id": 11,
+  "created_db_case_ids": [
+    23,
+    24,
+    25
+  ],
+  "created_db_case_count": 3,
+  "cleaned_db_case_count": 3,
+  "protected_case_id": 18,
+  "protected_before": {
+    "total_count": 120,
+    "risk_level": "YELLOW",
+    "event_count": 1,
+    "follow_up_count": 0,
+    "affected_count": 8
+  },
+  "protected_after": {
+    "total_count": 120,
+    "risk_level": "YELLOW",
+    "event_count": 1,
+    "follow_up_count": 0,
+    "affected_count": 8
+  },
+  "protected_unchanged": true,
+  "fatal_error": "",
+  "completed_at": "2026-10-03T11:50:50"
+}

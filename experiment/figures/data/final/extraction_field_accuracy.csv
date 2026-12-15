@@ -1,0 +1,14 @@
+﻿field,accuracy_percent,correct,total
+affectedCount,45.45,5,11
+ageStage,75.0,6,8
+appetiteChange,50.0,1,2
+deathCount,100.0,4,4
+diarrhea,100.0,8,8
+duration,66.67,2,3
+medicationHistory,50.0,1,2
+neurologicalSymptoms,100.0,3,3
+otherSymptoms,0.0,0,3
+respiratorySymptoms,50.0,2,4
+temperature,100.0,4,4
+totalCount,66.67,4,6
+vomiting,100.0,5,5

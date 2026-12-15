@@ -1,0 +1,4 @@
+.classes/
+.lib/
+__pycache__/
+*.pyc

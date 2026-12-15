@@ -1,0 +1,10 @@
+﻿metric,value
+missing field Precision(%),92.86
+missing field Recall(%),92.86
+missing field F1(%),92.86
+补全成功率(%),30.0
+字段保留率(%),100.0
+重复追问率(%),60.0
+无效追问率(%),7.14
+正确停止率(%),60.0
+平均轮数,1.0

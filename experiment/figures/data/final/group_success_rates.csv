@@ -1,0 +1,6 @@
+﻿experiment_group,pass_percent,passed,total
+EXTRACTION,33.33,5,15
+COMPLETION,30.0,3,10
+RISK,100.0,10,10
+FOLLOW_UP,90.0,9,10
+RAG,20.0,1,5

@@ -1,0 +1,30 @@
+# 复制为 experiment-config.yml 后，根据本机环境填写。
+# 正式提交包不包含真实数据库密码或测试账号密码。
+backend_port: 20001
+backend_jar: backend/target/backend-1.0.0.jar
+ollama_url: http://127.0.0.1:11434
+chat_model: qwen2.5:7b
+embedding_model: nomic-embed-text
+request_timeout_seconds: 180
+startup_timeout_seconds: 240
+
+mysql_command: mysql
+db_host: localhost
+db_port: 3306
+db_name: pig_health_smart_medicine
+db_user: root
+db_password: CHANGE_ME
+
+experiment_account: experiment_runner
+experiment_password: CHANGE_ME
+experiment_email: experiment_runner@local.test
+cleanup_after_run: true
+
+# 如需重新执行隔离实验，请填写需要保护的正式病例信息。
+protected_user_id: 0
+protected_case_id: 0
+protected_total_count: 0
+protected_affected_count: 0
+protected_risk_level: YELLOW
+protected_event_count: 0
+protected_follow_up_count: 0
